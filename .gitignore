@@ -1,0 +1,16 @@
+# Node
+node-api/node_modules/
+node-api/.env
+
+# Python
+python-worker/__pycache__/
+python-worker/.env
+python-worker/reports/
+*.pyc
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
